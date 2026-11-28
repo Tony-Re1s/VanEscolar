@@ -432,5 +432,111 @@
   "hashtags": ["vanescolar", "transporteescolar", "tioescolar", "tiadavan", "motoristadevan"],
   "story": {"selo": "Pergunta do dia", "emoji": "💛", "titulo": "O que te faz *gostar* de ser tio ou tia da van?", "pergunta": "Conta pra gente 👇"},
   "status": "pendente", "publicado_em": null
+ },
+ {
+  "id": "030", "data_sugerida": "2026-11-30", "dia": "seg", "formato": "carrossel", "pilar": "gestao",
+  "tema": "Caixa nas férias: como atravessar dezembro e janeiro",
+  "slides": [
+   {"modelo": "capa", "selo": "💰 Gestão da van", "emoji": "🏖️", "titulo": "Férias chegando: o *caixa* aguenta?", "texto": "Como passar dezembro e janeiro sem aperto."},
+   {"modelo": "lista", "fundo": "claro", "titulo": "As contas *não tiram férias*", "itens": ["Parcela e seguro da van", "IPVA e licenciamento", "Revisão das férias", "As suas contas de casa"]},
+   {"modelo": "texto", "fundo": "claro", "emoji": "📄", "titulo": "O que diz o seu *contrato*?", "texto": "Se o valor do ano é dividido em 12 parcelas, janeiro também é mês de receber. Deixe isso escrito e lembre os pais antes das férias."},
+   {"modelo": "texto", "fundo": "claro", "emoji": "🐷", "titulo": "Separe uma *reserva*", "texto": "Guarde um pouco de cada mensalidade de dezembro. O IPVA costuma vencer no começo do ano: confira o calendário do seu estado."},
+   {"modelo": "lista", "fundo": "grad", "icone": "1", "titulo": "Plano para *janeiro*", "itens": ["Some as contas fixas", "Veja o que entra", "Corte o que der", "Agende a revisão"]},
+   {"modelo": "cta", "titulo": "Salve para *dezembro*", "texto": "E mande para o colega que sempre sofre em janeiro.", "botao": "Salvar e compartilhar 💛"}
+  ],
+  "legenda": "Tio e tia: o seu caixa está pronto para as férias? 🏖️🚐\n\nA rota para, mas as contas continuam: parcela e seguro da van, IPVA, licenciamento, revisão e as contas de casa.\n\n📄 Confira o que o seu contrato diz sobre as parcelas do ano\n🐷 Separe uma reserva já em dezembro\n📅 O IPVA costuma vencer no começo do ano: veja o calendário do seu estado\n\nSalve e conta: qual conta mais pesa no seu janeiro? 👇",
+  "hashtags": ["vanescolar", "transporteescolar", "tioescolar", "tiadavan", "motoristadevan"],
+  "story": {"selo": "Pergunta do dia", "emoji": "🏖️", "titulo": "Qual conta mais *pesa* no seu janeiro?", "pergunta": "Conta pra gente 👇"},
+  "status": "pendente", "publicado_em": null
+ },
+ {
+  "id": "031", "data_sugerida": "2026-12-01", "dia": "ter", "formato": "reels", "pilar": "humor",
+  "tema": "Achados e perdidos da van",
+  "cenas": [
+   {"emoji": "🔎", "titulo": "Achados e\nperdidos\n*da van*", "dur": 2.2, "fundo": "grad"},
+   {"emoji": "🧥", "titulo": "O casaco que\n*ninguém*\nreconhece", "dur": 2.4, "fundo": "navy"},
+   {"emoji": "🥤", "titulo": "Garrafinha\nesquecida\ndesde *agosto*", "dur": 2.4, "fundo": "grad"},
+   {"emoji": "🦷", "titulo": "“Tio, meu\ndente caiu\n*aqui dentro*!”", "dur": 2.5, "fundo": "amarelo"},
+   {"emoji": "🎒", "titulo": "E a lancheira\nvolta *mais cheia*\ndo que foi", "dur": 2.5, "fundo": "navy"}
+  ],
+  "fim": {"titulo": "Marca um tio ou tia da van 👇", "sub": "Turminha a Bordo", "botao": "Siga @turminha_abordo", "dur": 2.6},
+  "legenda": "Tio e tia: o achados e perdidos da sua van também dá um bazar? 🔎😂\n\n🧥 O casaco que ninguém reconhece\n🥤 A garrafinha esquecida há meses\n🦷 O dente de leite que caiu no banco\n🎒 A lancheira que volta mais cheia do que foi\n\nQual é o objeto mais estranho que já ficou na sua van? Conta aqui e marca um colega! 👇",
+  "hashtags": ["vanescolar", "transporteescolar", "tioescolar", "tiadavan", "motoristadevan"],
+  "story": {"selo": "Pergunta do dia", "emoji": "🔎", "titulo": "Qual o objeto mais *estranho* que já ficou na sua van?", "pergunta": "Conta pra gente 👇"},
+  "status": "pendente", "publicado_em": null
+ },
+ {
+  "id": "032", "data_sugerida": "2026-12-02", "dia": "qua", "formato": "carrossel", "pilar": "documentacao",
+  "tema": "Autorização do Detran: o documento que fica dentro da van",
+  "slides": [
+   {"modelo": "capa", "selo": "📋 Documentação", "emoji": "🪪", "titulo": "A *autorização* que mora dentro da van", "texto": "O que o CTB diz sobre ela e como manter tudo certo."},
+   {"modelo": "texto", "fundo": "claro", "emoji": "📜", "titulo": "O que diz o *CTB*", "texto": "Pelo art. 136, a van escolar só circula com autorização do órgão de trânsito do estado (o Detran)."},
+   {"modelo": "lista", "fundo": "claro", "titulo": "Para ter a *autorização*", "itens": ["Inspeção a cada 6 meses", "Faixa amarela com ESCOLAR", "Registrador de velocidade e tempo", "Um cinto para cada lugar"]},
+   {"modelo": "texto", "fundo": "claro", "emoji": "👀", "titulo": "Afixada e *à vista*", "texto": "O art. 137 manda deixar a autorização na parte interna da van, em local visível, com a lotação permitida escrita."},
+   {"modelo": "texto", "fundo": "grad", "emoji": "🏛️", "titulo": "A cidade pode *pedir mais*", "texto": "O CTB deixa o município ter regras próprias, como alvará ou cadastro. Prazos e renovação: confirme no Detran e na prefeitura."},
+   {"modelo": "cta", "titulo": "Salve e *confira a sua*", "texto": "E mande para o colega que nem lembra onde colou a dele.", "botao": "Salvar e compartilhar 💛"}
+  ],
+  "legenda": "Tio e tia: a autorização da sua van está à vista e em dia? 🪪🚐\n\nPelo CTB (art. 136), a van escolar só circula com autorização do Detran. Para ter essa autorização, a van precisa de inspeção semestral, faixa amarela com ESCOLAR, registrador de velocidade e tempo e um cinto para cada lugar, entre outros itens.\n\n👀 O art. 137 pede que ela fique afixada dentro da van, em local visível, com a lotação permitida\n🏛️ A sua cidade pode exigir mais coisas, como alvará ou cadastro\n\nPrazos e renovação mudam de lugar para lugar: confirme no Detran e na prefeitura.\n\nSalve e conta: onde fica a autorização na sua van? 👇",
+  "hashtags": ["vanescolar", "transporteescolar", "tioescolar", "tiadavan", "motoristadevan"],
+  "story": {"selo": "Pergunta do dia", "emoji": "🪪", "titulo": "Quanto tempo *leva* a renovação na sua cidade?", "pergunta": "Conta pra gente 👇"},
+  "status": "pendente", "publicado_em": null
+ },
+ {
+  "id": "033", "data_sugerida": "2026-12-03", "dia": "qui", "formato": "carrossel", "pilar": "app",
+  "tema": "Aviso para a van toda: escreve uma vez e todos os pais veem",
+  "slides": [
+   {"modelo": "capa", "selo": "Para tios e tias", "emoji": "📣", "titulo": "Atrasou? *Um aviso* para a van toda", "texto": "Sem mandar a mesma mensagem 15 vezes."},
+   {"modelo": "lista", "fundo": "claro", "icone": "✕", "titulo": "Como é *hoje*", "itens": ["Mesma mensagem, pai por pai", "Alguém sempre fica sem saber", "Celular na mão com a van parada", "E a rota atrasa mais ainda"]},
+   {"modelo": "tela", "fundo": "claro", "titulo": "Avise *todos* de uma vez", "texto": "Na tela da chamada, toque em “Avisar todos os pais desta van”, escolha um aviso pronto ou escreva o seu.", "tela": "chamada_full", "altura": 400, "topo": 300},
+   {"modelo": "lista", "fundo": "grad", "titulo": "Com o *Turminha*", "itens": ["Avisos prontos de atraso", "Publica com 1 toque", "Aparece no topo da área dos pais"]},
+   {"modelo": "cta", "titulo": "Teste *30 dias* grátis", "texto": "Sem cartão. Direto no navegador do celular.", "botao": "Link na bio 👆"}
+  ],
+  "legenda": "Tio e tia: trânsito parado e 15 pais para avisar, um por um? 📣🚐\n\nNo Turminha a Bordo, na tela da chamada, você toca em “Avisar todos os pais desta van”:\n✅ Escolhe um aviso pronto (“Hoje a van vai atrasar uns 15 minutos”) ou escreve o seu\n✅ Publica com 1 toque\n✅ O aviso aparece no topo da área de cada família da van\n\nVocê avisa uma vez e volta para a rota. Teste 30 dias grátis, sem cartão — link na bio.\n\nQuanto tempo você gasta avisando atraso hoje? 👇",
+  "hashtags": ["vanescolar", "transporteescolar", "tioescolar", "tiadavan", "motoristadevan"],
+  "story": {"selo": "Pergunta do dia", "emoji": "📣", "titulo": "Como você *avisa os pais* quando a van atrasa?", "pergunta": "Conta pra gente 👇"},
+  "status": "pendente", "publicado_em": null
+ },
+ {
+  "id": "034", "data_sugerida": "2026-12-04", "dia": "sex", "formato": "carrossel", "pilar": "pais",
+  "tema": "Fim de ano com os pais: agradecer e garantir a vaga de 2027",
+  "slides": [
+   {"modelo": "capa", "selo": "🤝 Você e os pais", "emoji": "🎄", "titulo": "Feche o ano *em alta* com os pais", "texto": "Um agradecimento bem feito segura a família para 2027."},
+   {"modelo": "lista", "fundo": "claro", "icone": "1", "titulo": "Antes das *férias*", "itens": ["Avise a data da última rota", "Agradeça a confiança", "Confirme a vaga de 2027", "Diga quando volta"]},
+   {"modelo": "texto", "fundo": "claro", "emoji": "📲", "titulo": "Uma mensagem *pronta*", "caixa": "Olá! A última rota do ano será dia ___. Obrigado pela confiança em 2026, foi um prazer levar a turma! 💛 Já posso reservar a vaga para 2027? Me confirme até dia ___. Boas festas!"},
+   {"modelo": "texto", "fundo": "claro", "emoji": "⏳", "titulo": "Dê um *prazo*", "texto": "Vaga sem resposta não pode ficar presa. Com uma data combinada, você sabe cedo quantos lugares tem para oferecer."},
+   {"modelo": "texto", "fundo": "grad", "emoji": "💛", "titulo": "Você *merece* o obrigado", "texto": "Foi um ano inteiro de pontualidade e cuidado. Agradecer também é lembrar os pais do valor do seu trabalho."},
+   {"modelo": "cta", "titulo": "Salve e *mande em dezembro*", "texto": "E compartilhe com o colega que ainda não fechou as vagas de 2027.", "botao": "Salvar e compartilhar 💛"}
+  ],
+  "legenda": "Tio e tia: já mandou a mensagem de fim de ano para os pais? 🎄🚐\n\nUm bom fechamento faz a família voltar em 2027:\n1️⃣ Avise a data da última rota\n2️⃣ Agradeça a confiança\n3️⃣ Confirme a vaga do ano que vem, com prazo para responder\n4️⃣ Diga quando a van volta\n\nTem uma mensagem pronta no carrossel, é só copiar e completar.\n\nSalve e conta: você já está fechando as vagas de 2027? 👇",
+  "hashtags": ["vanescolar", "transporteescolar", "tioescolar", "tiadavan", "motoristadevan"],
+  "story": {"selo": "Pergunta do dia", "emoji": "🎄", "titulo": "Quantas vagas de 2027 você *já fechou*?", "pergunta": "Conta pra gente 👇"},
+  "status": "pendente", "publicado_em": null
+ },
+ {
+  "id": "035", "data_sugerida": "2026-12-05", "dia": "sab", "formato": "carrossel", "pilar": "pratico",
+  "tema": "Rota de 2027: como montar o trajeto com os alunos novos",
+  "slides": [
+   {"modelo": "capa", "selo": "🧰 Van caprichada", "emoji": "🗺️", "titulo": "Rota nova para 2027 *sem correria*", "texto": "Monte o trajeto antes da volta às aulas e comece o ano no horário."},
+   {"modelo": "lista", "fundo": "claro", "icone": "1", "titulo": "Passo a *passo*", "itens": ["Liste endereços e escolas", "Marque tudo num mapa", "Agrupe por bairro", "Defina a ordem de embarque"]},
+   {"modelo": "texto", "fundo": "claro", "emoji": "⏱️", "titulo": "Faça o *teste*", "texto": "Rode o trajeto no horário real, num dia de semana. O tempo do mapa às 10h não é o tempo das 6h40."},
+   {"modelo": "texto", "fundo": "claro", "emoji": "📲", "titulo": "Combine o *horário*", "texto": "Com a rota testada, mande para cada família o horário de passagem. Começar o ano combinado evita atraso e reclamação."},
+   {"modelo": "texto", "fundo": "grad", "emoji": "🔁", "titulo": "Deixe uma *folga*", "texto": "Alguns minutos de sobra para trânsito e chuva. É essa folga que faz a sua van chegar no horário o ano todo."},
+   {"modelo": "cta", "titulo": "Salve para *janeiro*", "texto": "E mande para o colega que monta a rota no primeiro dia de aula.", "botao": "Salvar e compartilhar 💛"}
+  ],
+  "legenda": "Tio e tia: a rota de 2027 já está desenhada? 🗺️🚐\n\n1️⃣ Liste endereços e escolas\n2️⃣ Marque tudo num mapa\n3️⃣ Agrupe por bairro\n4️⃣ Defina a ordem de embarque\n\n⏱️ Teste o trajeto no horário real, num dia de semana\n📲 Combine o horário de passagem com cada família\n🔁 Deixe alguns minutos de folga para trânsito e chuva\n\nSalve e conta: quanto tempo leva a sua rota da manhã? 👇",
+  "hashtags": ["vanescolar", "transporteescolar", "tioescolar", "tiadavan", "motoristadevan"],
+  "story": {"selo": "Pergunta do dia", "emoji": "🗺️", "titulo": "Quanto tempo *leva* a sua rota da manhã?", "pergunta": "Conta pra gente 👇"},
+  "status": "pendente", "publicado_em": null
+ },
+ {
+  "id": "036", "data_sugerida": "2026-12-06", "dia": "dom", "formato": "post", "pilar": "afeto",
+  "tema": "Frase de domingo: o primeiro bom-dia",
+  "slides": [
+   {"modelo": "citacao", "fundo": "grad", "selo": "💛 Domingo", "texto": "Para muita criança, o primeiro *bom-dia* do dia vem de você.", "autor": "A todos os tios e tias da van"}
+  ],
+  "legenda": "Antes da escola, antes do professor, antes dos amigos: muitas vezes é o seu bom-dia na porta da van que abre o dia de uma criança. 🚐💛\n\nPode parecer pouco, mas é isso que elas vão lembrar.\n\nBom domingo e bom descanso, turminha!\n\nMarca aqui um tio ou uma tia da van que capricha no bom-dia 👇",
+  "hashtags": ["vanescolar", "transporteescolar", "tioescolar", "tiadavan", "motoristadevan"],
+  "story": {"selo": "Pergunta do dia", "emoji": "☀️", "titulo": "Qual é o *bom-dia* mais bonito que você já ouviu na van?", "pergunta": "Conta pra gente 👇"},
+  "status": "pendente", "publicado_em": null
  }
 ]
