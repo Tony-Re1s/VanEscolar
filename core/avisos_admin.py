@@ -106,7 +106,7 @@ def boas_vindas(nome: str | None, email: bool = False) -> str:
             "📲 Dica: no navegador do celular, use *Adicionar à tela inicial* que o app abre igual aplicativo.\n\n"
             "Precisou de qualquer coisa, me chama aqui ou no *Fale conosco* do app. Tô aqui pra te ajudar! 😊")
     if email:     # no e-mail não tem negrito do WhatsApp e "aqui" vira "respondendo este e-mail"
-        txt = txt.replace("*", "").replace("me chama aqui", "é só responder este e-mail")
+        txt = txt.replace("*", "").replace("me chama aqui ou no Fale", "é só responder este e-mail ou chamar no Fale")
     return txt
 
 
