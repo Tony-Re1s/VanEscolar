@@ -2,7 +2,7 @@
 import streamlit as st
 
 from core import auth, planos as pl, repo
-from core.fmt import data_br, hoje
+from core.fmt import data_br, hoje, so_digitos
 from telas import _ui
 
 u = st.session_state["usuario"]
@@ -36,7 +36,8 @@ if travado:
                 unsafe_allow_html=True)
 with st.form("nova_empresa"):
     nome = st.text_input("Seu nome ou nome do transporte *", value=u.get("nome") or "")
-    telefone = st.text_input("WhatsApp", placeholder="(11) 99999-9999")
+    telefone = st.text_input("WhatsApp com DDD *", placeholder="(11) 99999-9999",
+                             help="Para o suporte falar com você e para os avisos aos pais.")
     if travado:
         cod_ind = cod_link
     else:
@@ -50,6 +51,12 @@ with st.form("nova_empresa"):
 if ok:
     if not nome.strip():
         st.error("Preencha o nome.")
+        st.stop()
+    _d = so_digitos(telefone)
+    if _d.startswith("55") and len(_d) in (12, 13):
+        _d = _d[2:]
+    if len(_d) not in (10, 11):
+        st.error("Preencha o WhatsApp com DDD, por exemplo (11) 99999-9999.")
         st.stop()
     indicador = None
     if cod_ind.strip():
