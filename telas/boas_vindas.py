@@ -81,6 +81,7 @@ if ok:
     st.session_state["_apagar_cookie_ind"] = True
     from core import avisos_admin
     _p = presente or deg
+    avisos_admin.enviar_boas_vindas(nome.strip(), u["email"])
     avisos_admin.conta_nova(nome.strip(), u["email"], telefone or None, indicador["nome"] if indicador else None,
                             f"{pl.catalogo().get(_p[0], {}).get('nome', _p[0])} até {data_br(_p[1])}" if _p else None)
     auth.perfil(u)

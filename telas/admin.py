@@ -6,7 +6,7 @@ import streamlit as st
 from core import auth, avisos_admin
 from core import planos as pl
 from core import repo
-from core.fmt import brl, data_br, hoje, link_email, link_whats, somar_meses
+from core.fmt import brl, data_br, hoje, link_whats, somar_meses
 from telas import _ui
 
 if not st.session_state["usuario"].get("admin"):
@@ -205,13 +205,12 @@ for r in sel:
             if bv:
                 st.link_button("Mandar boas-vindas", bv, icon=":material/waving_hand:", width="stretch", type="primary",
                                help="Abre o WhatsApp com a mensagem de boas-vindas pronta e um resumo do app.")
-            else:
-                be = link_email(r["email"], "Bem-vindo(a) à Turminha a Bordo 🚐",
-                                avisos_admin.boas_vindas(r["nome"], email=True))
-                if be:
-                    st.link_button("Mandar boas-vindas por e-mail", be, icon=":material/waving_hand:",
-                                   width="stretch", type="primary",
-                                   help="Sem WhatsApp no cadastro: abre o seu e-mail com a mensagem pronta.")
+            if st.button("Reenviar boas-vindas por e-mail" if bv else "Mandar boas-vindas por e-mail",
+                         key=f"bve_{r['id']}", icon=":material/mail:", width="stretch",
+                         type="secondary" if bv else "primary",
+                         help="Manda agora, direto do e-mail da Turminha para o e-mail do cliente."):
+                ok_, erro = avisos_admin.enviar_boas_vindas(r["nome"], r["email"], esperar=True)
+                st.toast(f"Boas-vindas enviadas para {r['email']}." if ok_ else f"Não enviou: {erro}")
         c1, c2 = st.container(key=f"linha_a_{r['id']}").columns(2)
         c3, c4 = st.container(key=f"linha_b_{r['id']}").columns(2)
         msg = _mensagem(r)
