@@ -90,11 +90,31 @@ def avisar(assunto: str, corpo: str, telegram: bool = True) -> None:
         _enviar_telegram(f"{assunto}\n\n{corpo}")
 
 
+def boas_vindas(nome: str | None) -> str:
+    """Mensagem de boas-vindas que o admin manda no WhatsApp para quem acabou de criar a conta."""
+    primeiro = (nome or "").strip().split(" ")[0]
+    oi = f"Oi, {primeiro}!" if primeiro else "Oi!"
+    return (f"{oi} Aqui é o Tony, da Turminha a Bordo 🚐💛\n\n"
+            "Vi que você criou sua conta, seja muito bem-vindo(a)! Fico muito feliz de ter você com a gente.\n\n"
+            "Em resumo, o app organiza o dia a dia da van no celular:\n"
+            "👦 Alunos, responsáveis e escolas num lugar só\n"
+            "🗺️ Rota do dia com aviso pros pais no WhatsApp\n"
+            "💰 Mensalidades: quem pagou, quem está em aberto e cobrança\n"
+            "👨‍👩‍👧 Portal dos pais: acompanham a van, avisam falta e veem as mensalidades\n\n"
+            "Pra começar: cadastre as escolas, depois os alunos e monte a rota. Em cada tela tem o botão "
+            "▶ *Ver como faz* com um vídeo curtinho, e o menu *Aprenda a usar* tem todos os vídeos.\n\n"
+            "📲 Dica: no navegador do celular, use *Adicionar à tela inicial* que o app abre igual aplicativo.\n\n"
+            "Precisou de qualquer coisa, me chama aqui ou no *Fale conosco* do app. Tô aqui pra te ajudar! 😊")
+
+
 def conta_nova(nome: str, email: str, telefone: str | None, indicador: str | None, presente: str | None) -> None:
+    from core.fmt import link_whats
+    zap = link_whats(telefone, boas_vindas(nome)) if telefone else None
     corpo = "\n".join([
         f"Empresa: {nome}",
         f"E-mail: {email}",
         f"WhatsApp: {telefone or 'não informado'}",
+        f"👋 Mandar boas-vindas no WhatsApp: {zap}" if zap else "",
         f"Indicado por: {indicador}" if indicador else "Sem indicação",
         f"Plano grátis: {presente}" if presente else "",
         "",

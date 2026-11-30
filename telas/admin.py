@@ -3,7 +3,7 @@ from datetime import timedelta
 
 import streamlit as st
 
-from core import auth
+from core import auth, avisos_admin
 from core import planos as pl
 from core import repo
 from core.fmt import brl, data_br, hoje, link_whats, somar_meses
@@ -199,6 +199,11 @@ for r in sel:
             if p2.button("Descartar pedido", key=f"desc_{r['id']}", icon=":material/close:", width="stretch"):
                 repo.salvar_pedido(r["id"], None)
                 st.rerun()
+        bv = link_whats(r["telefone"], avisos_admin.boas_vindas(r["nome"])) if r["telefone"] else None
+        desde = r["desde"].date() if hasattr(r["desde"], "date") else r["desde"]
+        if bv and desde and (HOJE - desde).days <= 15:     # conta nova: boas-vindas no WhatsApp
+            st.link_button("Mandar boas-vindas", bv, icon=":material/waving_hand:", width="stretch", type="primary",
+                           help="Abre o WhatsApp com a mensagem de boas-vindas pronta e um resumo do app.")
         c1, c2 = st.container(key=f"linha_a_{r['id']}").columns(2)
         c3, c4 = st.container(key=f"linha_b_{r['id']}").columns(2)
         msg = _mensagem(r)
