@@ -90,11 +90,11 @@ def avisar(assunto: str, corpo: str, telegram: bool = True) -> None:
         _enviar_telegram(f"{assunto}\n\n{corpo}")
 
 
-def boas_vindas(nome: str | None) -> str:
+def boas_vindas(nome: str | None, email: bool = False) -> str:
     """Mensagem de boas-vindas que o admin manda no WhatsApp para quem acabou de criar a conta."""
     primeiro = (nome or "").strip().split(" ")[0]
     oi = f"Oi, {primeiro}!" if primeiro else "Oi!"
-    return (f"{oi} Aqui é o Tony, da Turminha a Bordo 🚐💛\n\n"
+    txt = (f"{oi} Aqui é o Tony, da Turminha a Bordo 🚐💛\n\n"
             "Vi que você criou sua conta, seja muito bem-vindo(a)! Fico muito feliz de ter você com a gente.\n\n"
             "Em resumo, o app organiza o dia a dia da van no celular:\n"
             "👦 Alunos, responsáveis e escolas num lugar só\n"
@@ -105,6 +105,9 @@ def boas_vindas(nome: str | None) -> str:
             "▶ *Ver como faz* com um vídeo curtinho, e o menu *Aprenda a usar* tem todos os vídeos.\n\n"
             "📲 Dica: no navegador do celular, use *Adicionar à tela inicial* que o app abre igual aplicativo.\n\n"
             "Precisou de qualquer coisa, me chama aqui ou no *Fale conosco* do app. Tô aqui pra te ajudar! 😊")
+    if email:     # no e-mail não tem negrito do WhatsApp e "aqui" vira "respondendo este e-mail"
+        txt = txt.replace("*", "").replace("me chama aqui", "é só responder este e-mail")
+    return txt
 
 
 def conta_nova(nome: str, email: str, telefone: str | None, indicador: str | None, presente: str | None) -> None:
