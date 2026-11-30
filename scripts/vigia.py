@@ -6,7 +6,8 @@ enquanto continuar fora e 1 vez quando voltar. O estado fica no banco (config 'v
 
 Variáveis: NEON_URL (estado + chat do Telegram), TELEGRAM_TOKEN (opcional),
 EMAIL_USUARIO / EMAIL_SENHA_APP / EMAIL_AVISAR (opcionais, Gmail com senha de app).
-Apps: VIGIA_APPS="Nome|url|reinicia;Nome|url" (padrão: Turminha e Finanças).
+Apps: VIGIA_APPS="Nome|url|reinicia;Nome|url" (Secret; sem ele, só a Turminha). O registro do Actions é público:
+apps de fora deste repositório aparecem só como "app 2", "app 3"...
 
 Reinício automático (só para app deste repositório, marcado "reinicia"): o Streamlit não tem API de reboot. O truque
 conhecido é mudar o requirements.txt — o Streamlit reinstala as dependências e sobe o app de novo. O vigia troca uma
@@ -29,7 +30,7 @@ from playwright.sync_api import sync_playwright
 from sqlalchemy import create_engine, text
 
 BRT = timezone(timedelta(hours=-3))
-PADRAO = "Turminha a Bordo|https://turminhaabordo.streamlit.app/|reinicia;Finanças|https://financaspes.streamlit.app/"
+PADRAO = "Turminha a Bordo|https://turminhaabordo.streamlit.app/|reinicia"
 LEMBRAR_A_CADA = timedelta(hours=3)
 
 
@@ -72,16 +73,17 @@ def testar(so: str | None = None) -> dict[str, tuple[bool, str]]:
     res = {}
     with sync_playwright() as p:
         b = p.chromium.launch()
-        for nome, url, _ in apps():
+        for i, (nome, url, deste_repo) in enumerate(apps(), 1):
             if so and nome != so:
                 continue
+            rotulo = nome if deste_repo else f"app {i}"   # log público: sem nome de app pessoal
             pg = b.new_page()
             ok, motivo = abre(pg, url)
             if not ok:
-                print(f"  {nome}: falhou ({motivo}) — tentando de novo em 1 min")
+                print(f"  {rotulo}: falhou — tentando de novo em 1 min")
                 pg.wait_for_timeout(60000)
                 ok, motivo = abre(pg, url)
-            print(f"{nome}: {'OK' if ok else 'FORA — ' + motivo}")
+            print(f"{rotulo}: {'OK' if ok else 'FORA'}")
             res[nome] = (ok, motivo)
             pg.close()
         b.close()
@@ -133,7 +135,7 @@ def email(assunto: str, corpo: str):
 
 
 def avisar(engine, assunto: str, corpo: str):
-    print(f"AVISO: {assunto}")
+    print("AVISO enviado (Telegram/e-mail)")   # o assunto pode ter o nome do app: fica fora do log público
     telegram(engine, f"{assunto}\n\n{corpo}")
     email(assunto, corpo)
 

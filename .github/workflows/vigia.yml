@@ -1,9 +1,9 @@
 name: Vigia dos apps
 
-# De 30 em 30 minutos um navegador abre os apps (Turminha e Finanças). Se algum dormiu, acorda.
+# De 30 em 30 minutos um navegador abre os apps (lista no Secret VIGIA_APPS; sem ele, só a Turminha). Se algum dormiu, acorda.
 # Se não abrir: no Turminha tenta o reinício automático (muda um comentário no requirements.txt → o Streamlit
 # reinstala e sobe o app de novo) e testa de novo; se continuar fora, avisa o Tony no Telegram e por e-mail.
-# Secrets usados: NEON_URL, TELEGRAM_TOKEN, EMAIL_USUARIO, EMAIL_SENHA_APP, EMAIL_AVISAR (os de e-mail são opcionais).
+# Secrets usados: NEON_URL, TELEGRAM_TOKEN, EMAIL_USUARIO, EMAIL_SENHA_APP, EMAIL_AVISAR (os de e-mail são opcionais), VIGIA_APPS.
 on:
   schedule:
     - cron: "7,37 * * * *"
@@ -33,4 +33,5 @@ jobs:
           EMAIL_USUARIO: ${{ secrets.EMAIL_USUARIO }}
           EMAIL_SENHA_APP: ${{ secrets.EMAIL_SENHA_APP }}
           EMAIL_AVISAR: ${{ secrets.EMAIL_AVISAR }}
+          VIGIA_APPS: ${{ secrets.VIGIA_APPS }}
         run: python scripts/vigia.py
