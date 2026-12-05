@@ -538,5 +538,111 @@
   "hashtags": ["vanescolar", "transporteescolar", "tioescolar", "tiadavan", "motoristadevan"],
   "story": {"selo": "Pergunta do dia", "emoji": "☀️", "titulo": "Qual é o *bom-dia* mais bonito que você já ouviu na van?", "pergunta": "Conta pra gente 👇"},
   "status": "pendente", "publicado_em": null
+ },
+ {
+  "id": "037", "data_sugerida": "2026-12-07", "dia": "seg", "formato": "carrossel", "pilar": "gestao",
+  "tema": "Dinheiro da van e dinheiro de casa: separe e pague o seu salário",
+  "slides": [
+   {"modelo": "capa", "selo": "💰 Gestão da van", "emoji": "🏦", "titulo": "Dinheiro da van e de casa *na mesma conta*?", "texto": "Separe e descubra quanto a sua van rende de verdade.", "tamanho": 96},
+   {"modelo": "texto", "fundo": "claro", "emoji": "🤯", "titulo": "O problema da *conta única*", "texto": "Entra mensalidade, sai mercado, sai combustível, sai a conta de luz… e no fim do mês ninguém sabe se a van deu lucro ou prejuízo."},
+   {"modelo": "lista", "fundo": "claro", "icone": "1", "titulo": "Separe em *3 passos*", "itens": ["Uma conta só para a van", "Toda mensalidade entra nela", "Todo gasto da van sai dela"], "texto": "Pode ser uma conta digital, sem complicação."},
+   {"modelo": "texto", "fundo": "claro", "emoji": "💵", "titulo": "Pague o *seu salário*", "texto": "Escolha um valor fixo e transfira para a sua conta pessoal no mesmo dia, todo mês. Como se você fosse funcionário da sua própria van."},
+   {"modelo": "texto", "fundo": "grad", "emoji": "🐷", "titulo": "O que sobra *é da van*", "texto": "Vira reserva para manutenção, IPVA, seguro e a troca da van no futuro. Assim, imprevisto não vira empréstimo."},
+   {"modelo": "cta", "titulo": "Salve e *separe hoje*", "texto": "E mande para o colega que paga o mercado com o dinheiro do combustível.", "botao": "Salvar e compartilhar 💛"}
+  ],
+  "legenda": "Tio e tia: o dinheiro da van e o de casa ainda moram na mesma conta? 🏦🚐\n\nQuando tudo se mistura, fica impossível saber se a van dá lucro. A saída é simples:\n\n1️⃣ Tenha uma conta só para a van (pode ser digital)\n2️⃣ Toda mensalidade entra nela\n3️⃣ Todo gasto da van sai dela\n💵 Todo mês, transfira um salário fixo para você\n🐷 O que sobrar fica de reserva para manutenção, IPVA, seguro e a próxima van\n\nSalve e conta: você já separa as contas ou ainda está tudo junto? 👇",
+  "hashtags": ["vanescolar", "transporteescolar", "tioescolar", "tiadavan", "motoristadevan"],
+  "story": {"selo": "Pergunta do dia", "emoji": "🏦", "titulo": "Você *já separa* o dinheiro da van do de casa?", "pergunta": "Conta pra gente 👇"},
+  "status": "pendente", "publicado_em": null
+ },
+ {
+  "id": "038", "data_sugerida": "2026-12-08", "dia": "ter", "formato": "reels", "pilar": "humor",
+  "tema": "O que o tio e a tia da van mais ouvem",
+  "cenas": [
+   {"emoji": "🚐", "titulo": "O que o tio\nda van\n*mais ouve*", "dur": 2.2, "fundo": "grad"},
+   {"emoji": "⏰", "titulo": "“Tio, falta\n*muito*?”", "sub": "(saímos faz 2 minutos)", "dur": 2.5, "fundo": "navy"},
+   {"emoji": "🎵", "titulo": "“Tio, coloca\na *minha*\nmúsica!”", "sub": "(o resto da van discorda)", "dur": 2.6, "fundo": "grad"},
+   {"emoji": "🎒", "titulo": "“Tio, esqueci\na mochila\n*em casa*”", "sub": "(já na porta da escola)", "dur": 2.6, "fundo": "amarelo"},
+   {"emoji": "💛", "titulo": "“Tio, amanhã\nvocê *vem*,\nné?”", "sub": "(todo santo dia)", "dur": 2.6, "fundo": "navy"}
+  ],
+  "fim": {"titulo": "Marca um tio ou tia da van 👇", "sub": "Turminha a Bordo", "botao": "Siga @turminha_abordo", "dur": 2.4},
+  "legenda": "Tio e tia: qual dessas você já ouviu hoje? 😂🚐\n\n⏰ “Tio, falta muito?” (dois minutos depois de sair)\n🎵 “Coloca a minha música!” (e a van inteira discorda)\n🎒 “Esqueci a mochila em casa” (na porta da escola)\n💛 “Amanhã você vem, né?” (todo santo dia)\n\nQual é a frase que você mais ouve na sua van? Conta aqui e marca um colega! 👇",
+  "hashtags": ["vanescolar", "transporteescolar", "tioescolar", "tiadavan", "motoristadevan"],
+  "story": {"selo": "Pergunta do dia", "emoji": "💬", "titulo": "Qual frase você *mais ouve* na sua van?", "pergunta": "Conta pra gente 👇"},
+  "status": "pendente", "publicado_em": null
+ },
+ {
+  "id": "039", "data_sugerida": "2026-12-09", "dia": "qua", "formato": "carrossel", "pilar": "documentacao",
+  "tema": "Curso de condutor escolar: a regra da renovação mudou",
+  "slides": [
+   {"modelo": "capa", "selo": "📋 Documentação", "emoji": "🎓", "titulo": "O seu curso de escolar *ainda vence*?", "texto": "A regra nacional mudou. Veja o que isso muda para você.", "tamanho": 96},
+   {"modelo": "texto", "fundo": "claro", "emoji": "📜", "titulo": "Como *era*", "texto": "Pela regra antiga do Contran (Resolução 789/2020), o curso de transporte escolar valia 5 anos e pedia um curso de atualização."},
+   {"modelo": "texto", "fundo": "claro", "emoji": "📌", "titulo": "Como *ficou*", "texto": "A Resolução 1.020/2025 do Contran substituiu a 789 e deixou de prever prazo de validade para o curso de escolar."},
+   {"modelo": "lista", "fundo": "claro", "titulo": "Isso *não mudou*", "itens": ["O curso continua obrigatório (CTB, art. 138)", "Ter mais de 21 anos", "CNH categoria D", "O curso registrado na sua CNH"]},
+   {"modelo": "texto", "fundo": "grad", "emoji": "🏛️", "titulo": "Antes de *comemorar*", "texto": "A prefeitura, a escola ou um contrato pode pedir curso recente. Se o seu venceu pela regra antiga, pergunte como fica. Confirme no Detran e na prefeitura."},
+   {"modelo": "cta", "titulo": "Salve e *confira o seu*", "texto": "E mande para o colega que estava para pagar a atualização.", "botao": "Salvar e compartilhar 💛"}
+  ],
+  "legenda": "Tio e tia: sabia que a regra de renovação do curso de escolar mudou? 🎓🚐\n\nPela regra antiga do Contran (Resolução 789/2020), o curso valia 5 anos e pedia atualização. A Resolução 1.020/2025 substituiu a 789 e deixou de prever prazo de validade para o curso de transporte escolar.\n\n✅ O curso continua obrigatório (CTB, art. 138), junto com idade mínima de 21 anos e CNH categoria D\n🏛️ A prefeitura, a escola ou um contrato pode pedir curso recente\n❓ Curso vencido pela regra antiga? Pergunte como fica o seu registro\n\nAs exigências mudam de cidade para cidade: confirme no Detran e na prefeitura antes de decidir.\n\nSalve e conta: na sua cidade, pedem curso atualizado? 👇",
+  "hashtags": ["vanescolar", "transporteescolar", "tioescolar", "tiadavan", "motoristadevan"],
+  "story": {"selo": "Pergunta do dia", "emoji": "🎓", "titulo": "Na sua cidade, pedem *curso atualizado* para a van?", "pergunta": "Conta pra gente 👇"},
+  "status": "pendente", "publicado_em": null
+ },
+ {
+  "id": "040", "data_sugerida": "2026-12-10", "dia": "qui", "formato": "carrossel", "pilar": "app",
+  "tema": "A rota do dia no Google Maps em 1 toque, na ordem e sem quem faltou",
+  "slides": [
+   {"modelo": "capa", "selo": "Para tios e tias", "emoji": "🗺️", "titulo": "A rota do dia no *Maps* em 1 toque", "texto": "Na ordem certa e sem a casa de quem avisou falta.", "tamanho": 96},
+   {"modelo": "lista", "fundo": "claro", "icone": "✕", "titulo": "Como é *hoje*", "itens": ["Endereço digitado um por um", "Aluno novo, caminho na memória", "Passar na casa de quem faltou", "Rota refeita toda manhã"]},
+   {"modelo": "tela", "fundo": "claro", "titulo": "Abra a rota *pronta*", "texto": "Na tela da chamada, toque em “Abrir rota no Google Maps”: as casas e a escola já vêm na ordem da rota.", "tela": "chamada_full", "altura": 350, "topo": 432},
+   {"modelo": "lista", "fundo": "grad", "titulo": "Com o *Turminha*", "itens": ["Na ordem que você definiu", "Quem avisou falta fica de fora", "Na volta, a ordem se inverte", "“Como chegar” para cada casa"]},
+   {"modelo": "cta", "titulo": "Teste *30 dias* grátis", "texto": "Sem cartão. Direto no navegador do celular.", "botao": "Link na bio 👆"}
+  ],
+  "legenda": "Tio e tia: ainda digita endereço por endereço no GPS? 🗺️🚐\n\nNo Turminha a Bordo, na tela da chamada, você toca em “Abrir rota no Google Maps”:\n✅ As casas e a escola já vêm na ordem da sua rota\n✅ Quem avisou falta fica de fora\n✅ Na volta, a ordem se inverte sozinha\n📍 E cada aluno tem o botão “Como chegar” até a casa\n\nPerfeito para a rota nova de 2027, com alunos e endereços novos. (O Google Maps aceita até 9 paradas por rota.)\n\nTeste 30 dias grátis, sem cartão — link na bio.\n\nVocê usa GPS na rota ou já vai de cabeça? 👇",
+  "hashtags": ["vanescolar", "transporteescolar", "tioescolar", "tiadavan", "motoristadevan"],
+  "story": {"selo": "Pergunta do dia", "emoji": "🗺️", "titulo": "Na rota, você usa *GPS* ou vai de cabeça?", "pergunta": "Conta pra gente 👇"},
+  "status": "pendente", "publicado_em": null
+ },
+ {
+  "id": "041", "data_sugerida": "2026-12-11", "dia": "sex", "formato": "carrossel", "pilar": "pais",
+  "tema": "Criança atrasada no portão: combine o tempo de espera",
+  "slides": [
+   {"modelo": "capa", "selo": "🤝 Você e os pais", "emoji": "⏱️", "titulo": "Chegou no portão e *ninguém saiu*?", "texto": "Combine o tempo de espera e pare de atrasar a van toda.", "tamanho": 96},
+   {"modelo": "texto", "fundo": "claro", "emoji": "🚐", "titulo": "Um atraso vira *vários*", "texto": "Cada minuto parado num portão é um minuto a mais para todas as outras famílias da rota. Esperar sem limite é injusto com quem ficou pronto na hora."},
+   {"modelo": "lista", "fundo": "claro", "icone": "1", "titulo": "Combine *por escrito*", "itens": ["Quantos minutos você espera", "Até quando avisar que não vai", "O que fazer se não sair a tempo", "Vale igual para todos"]},
+   {"modelo": "texto", "fundo": "claro", "emoji": "📲", "titulo": "Uma mensagem *pronta*", "caixa": "Oi! Para ninguém da rota chegar atrasado, combinei com todas as famílias: espero até ___ minutos no portão. Se a criança não for, me avise até ___. Obrigado pela parceria! 💛"},
+   {"modelo": "texto", "fundo": "grad", "emoji": "💛", "titulo": "Regra clara *protege você*", "texto": "Com o combinado escrito, você não precisa discutir: só lembra o que todos aceitaram. Pontualidade é o seu diferencial."},
+   {"modelo": "cta", "titulo": "Salve e *combine já*", "texto": "E mande para o colega que vive esperando no portão.", "botao": "Salvar e compartilhar 💛"}
+  ],
+  "legenda": "Tio e tia: quanto tempo você espera no portão até a criança sair? ⏱️🚐\n\nCada minuto parado em uma casa atrasa todas as outras famílias da rota. Por isso vale combinar por escrito:\n\n1️⃣ Quantos minutos você espera\n2️⃣ Até que horas o pai avisa que a criança não vai\n3️⃣ O que fazer se ela não sair a tempo\n4️⃣ A regra vale igual para todos\n\nTem uma mensagem pronta no carrossel, é só copiar e completar. Dá para colocar também no contrato do ano que vem.\n\nSalve e conta: qual é o seu tempo de espera? 👇",
+  "hashtags": ["vanescolar", "transporteescolar", "tioescolar", "tiadavan", "motoristadevan"],
+  "story": {"selo": "Pergunta do dia", "emoji": "⏱️", "titulo": "Quantos minutos você *espera* no portão?", "pergunta": "Conta pra gente 👇"},
+  "status": "pendente", "publicado_em": null
+ },
+ {
+  "id": "042", "data_sugerida": "2026-12-12", "dia": "sáb", "formato": "carrossel", "pilar": "pratico",
+  "tema": "Faxina de férias: a van pronta para 2027",
+  "slides": [
+   {"modelo": "capa", "selo": "🧰 Van caprichada", "emoji": "🧽", "titulo": "Faxina de férias: a van *nova* para 2027", "texto": "Um capricho que as famílias notam no primeiro dia.", "tamanho": 96},
+   {"modelo": "lista", "fundo": "claro", "titulo": "Por *dentro*", "itens": ["Aspirar bancos e tapetes", "Pano úmido nos cintos e fivelas", "Limpar o trilho da porta", "Esvaziar os porta-objetos"]},
+   {"modelo": "lista", "fundo": "claro", "titulo": "E *mais*", "itens": ["Saídas e filtro do ar", "Vidros por dentro e por fora", "Devolver os achados e perdidos", "Cheiro bom, sem exagero"]},
+   {"modelo": "texto", "fundo": "claro", "emoji": "🔧", "titulo": "Aproveite e *confira*", "texto": "Com a van vazia fica fácil ver banco solto, cinto que não trava e lâmpada queimada. Anote e resolva antes da volta às aulas."},
+   {"modelo": "texto", "fundo": "grad", "emoji": "✨", "titulo": "Primeira impressão *conta*", "texto": "Van limpa e cheirosa no primeiro dia mostra às famílias novas o cuidado que você tem com cada detalhe."},
+   {"modelo": "cta", "titulo": "Salve a *checklist*", "texto": "E mande para o colega que vai começar a faxina.", "botao": "Salvar e compartilhar 💛"}
+  ],
+  "legenda": "Tio e tia: a faxina de férias da van já está na agenda? 🧽🚐\n\n🪣 Por dentro: aspirar bancos e tapetes, pano úmido nos cintos e fivelas, limpar o trilho da porta e esvaziar os porta-objetos\n❄️ Saídas e filtro do ar\n🪟 Vidros por dentro e por fora\n🎒 Devolver os achados e perdidos\n🔧 E, com a van vazia, conferir banco solto, cinto que não trava e lâmpada queimada\n\nVan limpinha no primeiro dia é o cartão de visita para as famílias novas de 2027.\n\nSalve e conta: qual parte da faxina dá mais trabalho na sua van? 👇",
+  "hashtags": ["vanescolar", "transporteescolar", "tioescolar", "tiadavan", "motoristadevan"],
+  "story": {"selo": "Pergunta do dia", "emoji": "🧽", "titulo": "Qual parte da *faxina* dá mais trabalho na sua van?", "pergunta": "Conta pra gente 👇"},
+  "status": "pendente", "publicado_em": null
+ },
+ {
+  "id": "043", "data_sugerida": "2026-12-13", "dia": "dom", "formato": "post", "pilar": "afeto",
+  "tema": "Frase de domingo: a aula que acontece dentro da van",
+  "slides": [
+   {"modelo": "citacao", "fundo": "grad", "selo": "💛 Domingo", "texto": "Pontualidade, paciência e cuidado: tem aula que acontece *dentro da van*.", "autor": "A todos os tios e tias da van"}
+  ],
+  "legenda": "Ninguém chama de aula, mas é: chegar no horário, esperar a vez de descer, colocar o cinto, dar bom-dia. Muita criança aprende isso com você, todo dia, no caminho. 🚐💛\n\nObrigado por ensinar sem precisar de quadro.\n\nBom domingo e bom descanso, turminha!\n\nMarca aqui um tio ou uma tia da van que ensina muito no caminho 👇",
+  "hashtags": ["vanescolar", "transporteescolar", "tioescolar", "tiadavan", "motoristadevan"],
+  "story": {"selo": "Pergunta do dia", "emoji": "💛", "titulo": "O que as crianças *aprendem* na sua van?", "pergunta": "Conta pra gente 👇"},
+  "status": "pendente", "publicado_em": null
  }
 ]
