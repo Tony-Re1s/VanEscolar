@@ -644,5 +644,111 @@
   "hashtags": ["vanescolar", "transporteescolar", "tioescolar", "tiadavan", "motoristadevan"],
   "story": {"selo": "Pergunta do dia", "emoji": "💛", "titulo": "O que as crianças *aprendem* na sua van?", "pergunta": "Conta pra gente 👇"},
   "status": "pendente", "publicado_em": null
+ },
+ {
+  "id": "044", "data_sugerida": "2026-12-14", "dia": "seg", "formato": "carrossel", "pilar": "gestao",
+  "tema": "Desconto para irmãos: como dar sem perder dinheiro",
+  "slides": [
+   {"modelo": "capa", "selo": "💰 Gestão da van", "emoji": "👧👦", "titulo": "Desconto para irmãos: *vale a pena*?", "texto": "Dá para fazer sem tirar dinheiro do seu bolso.", "tamanho": 96},
+   {"modelo": "texto", "fundo": "claro", "emoji": "🏠", "titulo": "Por que *pode valer*", "texto": "Irmãos costumam embarcar no mesmo portão: uma parada só, dois lugares ocupados. E a família fica mais tempo com você."},
+   {"modelo": "texto", "fundo": "claro", "emoji": "💺", "titulo": "Mas *cada lugar* conta", "texto": "O segundo irmão ocupa um banco e um cinto. Com a van cheia, aquele lugar poderia ser de um aluno pagando o valor cheio."},
+   {"modelo": "numero", "fundo": "claro", "selo": "Faça a conta", "numero": "10%", "titulo": "Um desconto *pequeno* já conquista", "texto": "Mensalidade de R$ 500 com 10% no 2º irmão: R$ 50 a menos por mês. Cabe na sua margem?"},
+   {"modelo": "lista", "fundo": "claro", "icone": "1", "titulo": "Regras *claras*", "itens": ["Só do 2º irmão em diante", "Mesmo endereço e horário", "Escrito no contrato", "Igual para todas as famílias"]},
+   {"modelo": "cta", "titulo": "Salve para a *rematrícula*", "texto": "E mande para o colega que vive recebendo esse pedido.", "botao": "Salvar e compartilhar 💛"}
+  ],
+  "legenda": "Tio e tia: você dá desconto para irmãos na van? 👧👦🚐\n\nPode valer a pena: irmãos costumam embarcar no mesmo portão, uma parada só para dois lugares ocupados, e a família tende a ficar mais tempo com você.\n\nMas cada lugar conta: com a van cheia, aquele banco poderia ser de um aluno pagando o valor cheio.\n\n📊 Faça a conta: mensalidade de R$ 500 com 10% no 2º irmão = R$ 50 a menos por mês. Cabe na sua margem?\n\nSe for dar, deixe a regra clara:\n1️⃣ Só do 2º irmão em diante\n2️⃣ Mesmo endereço e mesmo horário\n3️⃣ Escrito no contrato\n4️⃣ Igual para todas as famílias\n\nSalve para a rematrícula e conta: você dá desconto para irmãos? Quanto? 👇",
+  "hashtags": ["vanescolar", "transporteescolar", "tioescolar", "tiadavan", "motoristadevan"],
+  "story": {"selo": "Pergunta do dia", "emoji": "👧👦", "titulo": "Você dá *desconto* para irmãos na sua van?", "pergunta": "Conta pra gente 👇"},
+  "status": "pendente", "publicado_em": null
+ },
+ {
+  "id": "045", "data_sugerida": "2026-12-15", "dia": "ter", "formato": "reels", "pilar": "humor",
+  "tema": "O tio da van de férias (o corpo ainda não sabe)",
+  "cenas": [
+   {"emoji": "🏖️", "titulo": "O tio da van\n*de férias*", "dur": 2.2, "fundo": "grad"},
+   {"emoji": "⏰", "titulo": "Acorda 5h30\n*sem despertador*", "sub": "(e não tem rota)", "dur": 2.6, "fundo": "navy"},
+   {"emoji": "🛒", "titulo": "Conta a família\nno mercado:\n*1, 2, 3…*", "sub": "(tá todo mundo?)", "dur": 2.6, "fundo": "grad"},
+   {"emoji": "🚗", "titulo": "Confere o cinto\nde *todo mundo*\nno carro", "sub": "(até do sogro)", "dur": 2.6, "fundo": "amarelo"},
+   {"emoji": "🎵", "titulo": "E sente falta\naté da música\n*repetida*", "sub": "(só um pouquinho)", "dur": 2.6, "fundo": "navy"}
+  ],
+  "fim": {"titulo": "Marca um tio ou tia da van 👇", "sub": "Turminha a Bordo", "botao": "Siga @turminha_abordo", "dur": 2.4},
+  "legenda": "Tio e tia: as férias começaram, mas o corpo ainda não sabe 😂🚐\n\n⏰ Acorda 5h30 sem despertador (e não tem rota)\n🛒 Conta a família no mercado: 1, 2, 3… tá todo mundo?\n🚗 Confere o cinto de todo mundo no carro (até do sogro)\n🎵 E sente falta até da música repetida da turma\n\nQual mania da van você leva para as férias? Conta aqui e marca um colega! 👇",
+  "hashtags": ["vanescolar", "transporteescolar", "tioescolar", "tiadavan", "motoristadevan"],
+  "story": {"selo": "Pergunta do dia", "emoji": "🏖️", "titulo": "Qual mania da van você *leva para as férias*?", "pergunta": "Conta pra gente 👇"},
+  "status": "pendente", "publicado_em": null
+ },
+ {
+  "id": "046", "data_sugerida": "2026-12-16", "dia": "qua", "formato": "carrossel", "pilar": "documentacao",
+  "tema": "Tacógrafo da van: a verificação do Inmetro a cada 2 anos",
+  "slides": [
+   {"modelo": "capa", "selo": "📋 Documentação", "emoji": "⏱️", "titulo": "Tacógrafo da van: o *certificado* está em dia?", "texto": "Ele não basta funcionar: precisa estar verificado.", "tamanho": 92},
+   {"modelo": "texto", "fundo": "claro", "emoji": "📘", "titulo": "Por que a van *tem* um", "texto": "O CTB (art. 136) e a Resolução Contran 912/2022 exigem o registrador de velocidade e tempo (o tacógrafo) nos veículos de transporte escolar."},
+   {"modelo": "numero", "fundo": "claro", "selo": "Inmetro", "numero": "2", "titulo": "anos: o prazo da *verificação*", "texto": "Depois da verificação inicial, o tacógrafo precisa ser verificado de novo a cada dois anos."},
+   {"modelo": "lista", "fundo": "claro", "icone": "1", "titulo": "Como *funciona*", "itens": ["Selagem num posto autorizado", "Ensaio no órgão do Inmetro em até 7 dias", "Certificado preliminar de 30 dias", "Aprovado: certificado de até 2 anos"]},
+   {"modelo": "lista", "fundo": "claro", "titulo": "Para ficar *tranquilo*", "itens": ["Anote a validade do certificado", "Renove antes da vistoria", "Discos ou fitas de reserva", "Confirme na prefeitura/Detran"]},
+   {"modelo": "cta", "titulo": "Salve e *confira o seu*", "texto": "E mande para o colega que nem lembra quando verificou.", "botao": "Salvar e compartilhar 💛"}
+  ],
+  "legenda": "Tio e tia: o tacógrafo da sua van está com o certificado em dia? ⏱️🚐\n\nO CTB (art. 136) e a Resolução Contran 912/2022 exigem o registrador de velocidade e tempo nos veículos de transporte escolar. E não basta funcionar: segundo o Inmetro, depois da verificação inicial ele precisa ser verificado a cada 2 anos.\n\nComo funciona:\n1️⃣ Selagem num posto autorizado (a declaração vale 7 dias)\n2️⃣ Ensaio no órgão do Inmetro dentro desse prazo\n3️⃣ Certificado preliminar, válido por 30 dias\n4️⃣ Aprovado: certificado de verificação válido por até 2 anos\n\nDica: anote a validade e renove antes da vistoria. Cada cidade pode ter regras próprias, então confirme na prefeitura/Detran o que pedem na sua.\n\nSalve e conta: quando vence o certificado do seu tacógrafo? 👇",
+  "hashtags": ["vanescolar", "transporteescolar", "tioescolar", "tiadavan", "motoristadevan"],
+  "story": {"selo": "Pergunta do dia", "emoji": "⏱️", "titulo": "Você sabe quando vence o *certificado* do seu tacógrafo?", "pergunta": "Conta pra gente 👇"},
+  "status": "pendente", "publicado_em": null
+ },
+ {
+  "id": "047", "data_sugerida": "2026-12-17", "dia": "qui", "formato": "carrossel", "pilar": "app",
+  "tema": "Alergia, cuidado e quem pode buscar: o recado certo na hora da chamada",
+  "slides": [
+   {"modelo": "capa", "selo": "Para tios e tias", "emoji": "📝", "titulo": "O recado *importante* na hora certa", "texto": "Alergia, cuidado e quem pode buscar, direto na tela da chamada.", "tamanho": 96},
+   {"modelo": "lista", "fundo": "claro", "icone": "✕", "titulo": "Como é *hoje*", "itens": ["Recado perdido no WhatsApp", "Bilhete no porta-luvas", "Tudo guardado na memória", "Quem cobre sua folga não sabe"]},
+   {"modelo": "tela", "fundo": "claro", "titulo": "Aparece *na chamada*", "texto": "No cadastro do aluno, escreva em “Observações”. O aviso aparece com ⚠️ no cartão dele, na hora do embarque.", "tela": "card_ana_pend", "altura": 345, "topo": -62},
+   {"modelo": "lista", "fundo": "grad", "titulo": "Com o *Turminha*", "itens": ["Alergias e cuidados", "Quem pode buscar", "Escreve uma vez só", "Sempre à mão na rota"]},
+   {"modelo": "cta", "titulo": "Teste *30 dias* grátis", "texto": "Sem cartão. Direto no navegador do celular.", "botao": "Link na bio 👆"}
+  ],
+  "legenda": "Tio e tia: onde fica anotado que um aluno tem alergia ou quem pode buscar ele? 📝🚐\n\nRecado no WhatsApp se perde, bilhete no porta-luvas some, e a memória cansa no fim do dia.\n\nNo Turminha a Bordo, você escreve uma vez no cadastro do aluno, em “Observações”:\n⚠️ Alergias e cuidados\n👋 Quem pode buscar\n📍 E o aviso aparece no cartão do aluno, na tela da chamada, bem na hora do embarque\n\nTeste 30 dias grátis, sem cartão — link na bio.\n\nComo você guarda esses recados hoje? Conta aqui 👇",
+  "hashtags": ["vanescolar", "transporteescolar", "tioescolar", "tiadavan", "motoristadevan"],
+  "story": {"selo": "Pergunta do dia", "emoji": "📝", "titulo": "Onde você anota os *cuidados* de cada aluno?", "pergunta": "Conta pra gente 👇"},
+  "status": "pendente", "publicado_em": null
+ },
+ {
+  "id": "048", "data_sugerida": "2026-12-18", "dia": "sex", "formato": "carrossel", "pilar": "pais",
+  "tema": "Bagunça na van: como falar com os pais sem climão",
+  "slides": [
+   {"modelo": "capa", "selo": "🤝 Você e os pais", "emoji": "🙋", "titulo": "Bagunça na van: *como falar* com os pais", "texto": "Sem climão e com a família do seu lado.", "tamanho": 96},
+   {"modelo": "texto", "fundo": "claro", "emoji": "🕐", "titulo": "Fale *cedo*", "texto": "Não espere virar problema. Um aviso gentil no começo resolve mais do que uma conversa dura no fim do semestre."},
+   {"modelo": "lista", "fundo": "claro", "icone": "1", "titulo": "Na *conversa*", "itens": ["Em particular, nunca no grupo", "Conte o que aconteceu", "Explique: é a segurança de todos", "Combinem algo juntos"]},
+   {"modelo": "texto", "fundo": "claro", "emoji": "📲", "titulo": "Uma mensagem *pronta*", "caixa": "Oi! Queria contar com vocês: nos últimos dias, o(a) ___ tem ___ durante a viagem. Para a segurança da turma, todos ficam sentados e de cinto. Vocês conversam com ele(a) em casa? Obrigado pela parceria! 💛"},
+   {"modelo": "texto", "fundo": "grad", "emoji": "💛", "titulo": "E conte o que *melhorou*", "texto": "Quando a criança melhorar, avise também. Os pais adoram ouvir coisa boa, e a parceria fica mais forte."},
+   {"modelo": "cta", "titulo": "Salve para *quando precisar*", "texto": "E mande para o colega que tem uma turma animada.", "botao": "Salvar e compartilhar 💛"}
+  ],
+  "legenda": "Tio e tia: criança aprontando na van? Dá para falar com os pais sem climão 🙋🚐\n\n🕐 Fale cedo: um aviso gentil no começo resolve mais do que uma conversa dura no fim do semestre.\n\nNa conversa:\n1️⃣ Em particular, nunca no grupo\n2️⃣ Conte o que aconteceu, sem rótulos\n3️⃣ Explique por que importa: a segurança de todos\n4️⃣ Combinem algo juntos\n\nTem uma mensagem pronta no carrossel, é só completar.\n\n💛 E quando a criança melhorar, conte também: os pais adoram ouvir coisa boa.\n\nSalve e conta: qual é a bagunça mais comum na sua van? 👇",
+  "hashtags": ["vanescolar", "transporteescolar", "tioescolar", "tiadavan", "motoristadevan"],
+  "story": {"selo": "Pergunta do dia", "emoji": "🙋", "titulo": "Qual é a *bagunça* mais comum na sua van?", "pergunta": "Conta pra gente 👇"},
+  "status": "pendente", "publicado_em": null
+ },
+ {
+  "id": "049", "data_sugerida": "2026-12-19", "dia": "sáb", "formato": "carrossel", "pilar": "pratico",
+  "tema": "A pasta da van: documentos organizados no papel e no celular",
+  "slides": [
+   {"modelo": "capa", "selo": "🧰 Van caprichada", "emoji": "🗂️", "titulo": "A *pasta da van*: tudo num lugar só", "texto": "Chega de procurar documento na hora da vistoria.", "tamanho": 96},
+   {"modelo": "lista", "fundo": "claro", "titulo": "Na pasta *de papel*", "itens": ["Certificado do curso", "Apólice do seguro", "Certificado do tacógrafo", "Notas das revisões"]},
+   {"modelo": "lista", "fundo": "claro", "titulo": "No *celular*", "itens": ["CNH e documento da van digitais", "Foto de cada documento", "Contratos dos alunos", "Contatos dos responsáveis"]},
+   {"modelo": "texto", "fundo": "claro", "emoji": "☁️", "titulo": "Cópia *fora do celular*", "texto": "Salve as fotos também na nuvem ou num e-mail seu. Se o celular sumir, a papelada não vai junto."},
+   {"modelo": "texto", "fundo": "grad", "emoji": "✨", "titulo": "Organização *é profissionalismo*", "texto": "Na vistoria ou numa blitz, mostrar tudo em segundos poupa tempo e mostra o tio caprichoso que você é."},
+   {"modelo": "cta", "titulo": "Salve e *monte a sua*", "texto": "As férias são o melhor momento para organizar.", "botao": "Salvar e compartilhar 💛"}
+  ],
+  "legenda": "Tio e tia: na hora da vistoria, você acha todos os documentos de primeira? 🗂️🚐\n\nMonte a pasta da van nas férias:\n\n📁 No papel: certificado do curso, apólice do seguro, certificado do tacógrafo e notas das revisões\n📱 No celular: CNH e documento da van digitais (no app Carteira Digital de Trânsito), foto de cada documento, contratos dos alunos e contatos dos responsáveis\n☁️ E uma cópia fora do celular, na nuvem ou no seu e-mail\n\nNa vistoria ou numa blitz, mostrar tudo em segundos poupa tempo e passa a imagem de um profissional caprichoso.\n\nSalve e conta: a sua papelada fica no papel, no celular ou nos dois? 👇",
+  "hashtags": ["vanescolar", "transporteescolar", "tioescolar", "tiadavan", "motoristadevan"],
+  "story": {"selo": "Pergunta do dia", "emoji": "🗂️", "titulo": "Seus documentos ficam no *papel*, no celular ou nos dois?", "pergunta": "Conta pra gente 👇"},
+  "status": "pendente", "publicado_em": null
+ },
+ {
+  "id": "050", "data_sugerida": "2026-12-20", "dia": "dom", "formato": "post", "pilar": "afeto",
+  "tema": "Frase de domingo: mais um ano letivo de chegadas bem-feitas",
+  "slides": [
+   {"modelo": "citacao", "fundo": "grad", "selo": "💛 Domingo", "texto": "Mais um ano letivo em que cada viagem terminou com uma criança *chegando bem*.", "autor": "Obrigado, tios e tias da van"}
+  ],
+  "legenda": "Foram centenas de idas e voltas, com sol, chuva e trânsito. E no fim de cada uma, uma criança chegando bem na escola ou em casa. 🚐💛\n\nIsso é trabalho de quem acorda cedo, confere cada cinto e conhece cada criança pelo nome.\n\nObrigado por mais um ano, tio e tia. Bom descanso nas férias!\n\nComenta aqui com um 💛 se você fechou mais um ano na estrada 👇",
+  "hashtags": ["vanescolar", "transporteescolar", "tioescolar", "tiadavan", "motoristadevan"],
+  "story": {"selo": "Pergunta do dia", "emoji": "💛", "titulo": "Qual foi o momento *mais bonito* do seu ano na van?", "pergunta": "Conta pra gente 👇"},
+  "status": "pendente", "publicado_em": null
  }
 ]
