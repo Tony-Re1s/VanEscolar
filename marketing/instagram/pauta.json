@@ -750,5 +750,111 @@
   "hashtags": ["vanescolar", "transporteescolar", "tioescolar", "tiadavan", "motoristadevan"],
   "story": {"selo": "Pergunta do dia", "emoji": "💛", "titulo": "Qual foi o momento *mais bonito* do seu ano na van?", "pergunta": "Conta pra gente 👇"},
   "status": "pendente", "publicado_em": null
+ },
+ {
+  "id": "051", "data_sugerida": "2026-12-21", "dia": "seg", "formato": "carrossel", "pilar": "gestao",
+  "tema": "Ponto de equilíbrio: quantos alunos pagam as contas da van",
+  "slides": [
+   {"modelo": "capa", "selo": "💰 Gestão da van", "emoji": "🧮", "titulo": "Quantos alunos *pagam as contas*?", "texto": "A conta que mostra a partir de qual aluno a van dá lucro.", "tamanho": 96},
+   {"modelo": "lista", "fundo": "claro", "titulo": "Some os *custos do mês*", "itens": ["Parcela ou reserva da van", "Seguro, IPVA e licença (÷ 12)", "Manutenção e pneus", "Combustível da rota", "O *seu salário*"]},
+   {"modelo": "numero", "fundo": "claro", "selo": "Exemplo", "numero": "12", "titulo": "alunos para *empatar*", "texto": "Custos de R$ 6.000 no mês ÷ mensalidade de R$ 500 = 12 alunos. Abaixo disso, a van trabalha no prejuízo."},
+   {"modelo": "texto", "fundo": "claro", "emoji": "📈", "titulo": "Daí para cima, *é lucro*", "texto": "Cada aluno a mais, acima do ponto de equilíbrio, vira sobra no fim do mês (tirando o combustível extra, se mudar a rota)."},
+   {"modelo": "lista", "fundo": "grad", "titulo": "Use a conta para *decidir*", "itens": ["Quantas vagas abrir em 2027", "Se o reajuste é preciso", "Se cabe um desconto", "Se vale uma rota nova"]},
+   {"modelo": "cta", "botao": "Salvar e compartilhar 💛", "titulo": "Salve e *faça a sua*", "texto": "E mande para o colega que nunca fez essa conta."}
+  ],
+  "legenda": "Tio e tia: você sabe quantos alunos precisa ter só para pagar as contas da van? 🧮🚐\n\nEssa conta se chama ponto de equilíbrio, e é simples:\n\n1️⃣ Some os custos do mês: parcela ou reserva da van, seguro, IPVA e licença (divididos por 12), manutenção, pneus, combustível e o SEU salário\n2️⃣ Divida pelo valor da mensalidade\n\n📊 Exemplo: R$ 6.000 de custos ÷ R$ 500 de mensalidade = 12 alunos. Abaixo disso, a van trabalha no prejuízo. Acima, cada aluno vira sobra no fim do mês.\n\nCom esse número na mão fica mais fácil decidir quantas vagas abrir em 2027, se o reajuste é preciso e se cabe um desconto.\n\nSalve e conta: você já sabe o seu número? 👇",
+  "hashtags": ["vanescolar", "transporteescolar", "tioescolar", "tiadavan", "motoristadevan"],
+  "story": {"selo": "Pergunta do dia", "emoji": "🧮", "titulo": "Você sabe quantos alunos *pagam as contas* da sua van?", "pergunta": "Conta pra gente 👇"},
+  "status": "pendente", "publicado_em": null
+ },
+ {
+  "id": "052", "data_sugerida": "2026-12-22", "dia": "ter", "formato": "reels", "pilar": "humor",
+  "tema": "A tia da van na ceia de Natal",
+  "cenas": [
+   {"emoji": "🎄", "titulo": "A tia da van\n*na ceia de Natal*", "dur": 2.2, "fundo": "grad"},
+   {"emoji": "⏱️", "titulo": "Chega\n*10 minutos antes*", "sub": "(o portão não espera)", "dur": 2.6, "fundo": "navy"},
+   {"emoji": "📋", "titulo": "Faz a *chamada*\nantes do brinde", "sub": "(tá faltando o primo!)", "dur": 2.6, "fundo": "grad"},
+   {"emoji": "🗺️", "titulo": "Organiza a carona\n*por bairro*", "sub": "(rota otimizada)", "dur": 2.6, "fundo": "amarelo"},
+   {"emoji": "🎁", "titulo": "E guarda o desenho\nque ganhou\n*de um aluno*", "sub": "(o melhor presente do ano)", "dur": 2.8, "fundo": "navy"}
+  ],
+  "fim": {"titulo": "Marca uma tia ou tio da van 👇", "sub": "Turminha a Bordo", "botao": "Siga @turminha_abordo", "dur": 2.4},
+  "legenda": "Tia e tio: a van parou, mas na ceia de Natal o costume continua 😂🎄🚐\n\n⏱️ Chega 10 minutos antes (o portão não espera)\n📋 Faz a chamada antes do brinde: tá faltando o primo!\n🗺️ Organiza a carona da volta por bairro\n🎁 E guarda o desenho que ganhou de um aluno como o melhor presente do ano\n\nQual mania da van aparece na sua ceia? Conta aqui e marca um colega! 👇",
+  "hashtags": ["vanescolar", "transporteescolar", "tioescolar", "tiadavan", "motoristadevan"],
+  "story": {"selo": "Pergunta do dia", "emoji": "🎄", "titulo": "Qual mania da van *aparece na sua ceia*?", "pergunta": "Conta pra gente 👇"},
+  "status": "pendente", "publicado_em": null
+ },
+ {
+  "id": "053", "data_sugerida": "2026-12-23", "dia": "qua", "formato": "carrossel", "pilar": "documentacao",
+  "tema": "Exame toxicológico da CNH D: o periódico de 2 anos e meio",
+  "slides": [
+   {"modelo": "capa", "selo": "📋 Documentação", "emoji": "🧪", "titulo": "Exame *toxicológico*: o seu está em dia?", "texto": "Ele vence antes da CNH, e muita gente esquece.", "tamanho": 92},
+   {"modelo": "texto", "fundo": "claro", "emoji": "🪪", "titulo": "Quem *precisa*", "texto": "Todo motorista com CNH C, D ou E. Como o condutor escolar precisa da categoria D, a regra vale para todo tio e tia da van."},
+   {"modelo": "numero", "fundo": "claro", "selo": "Exame periódico", "numero": "2,5", "titulo": "anos: o *prazo*", "texto": "Para quem tem menos de 70 anos, o exame é refeito a cada 2 anos e 6 meses, mesmo com a CNH ainda válida."},
+   {"modelo": "texto", "fundo": "claro", "emoji": "⚠️", "titulo": "Vencido *dá multa*", "texto": "Dirigir com o exame periódico vencido é infração gravíssima, com qualquer veículo, até com o carro da família."},
+   {"modelo": "lista", "fundo": "claro", "icone": "1", "titulo": "Para ficar *tranquilo*", "itens": ["Descubra a data do seu", "Anote 30 dias antes", "Faça num laboratório credenciado", "Confirme no Detran"]},
+   {"modelo": "cta", "botao": "Salvar e compartilhar 💛", "titulo": "Salve e *confira o seu*", "texto": "E mande para o colega que nem lembra quando fez."}
+  ],
+  "legenda": "Tio e tia: quando você fez o último exame toxicológico? 🧪🚐\n\nQuem tem CNH C, D ou E precisa fazer o exame toxicológico, e o condutor escolar precisa da categoria D. Além do exame feito na renovação, existe o periódico: para quem tem menos de 70 anos, ele é refeito a cada 2 anos e 6 meses, mesmo com a CNH ainda válida.\n\n⚠️ Dirigir com o periódico vencido é infração gravíssima, e vale para qualquer veículo, até o carro da família no fim de semana.\n\nPara ficar tranquilo:\n1️⃣ Descubra a data do seu\n2️⃣ Anote um lembrete 30 dias antes\n3️⃣ Faça num laboratório credenciado\n4️⃣ Confirme no Detran do seu estado como consultar e regularizar\n\nSalve e conta: você já sabe quando vence o seu? 👇",
+  "hashtags": ["vanescolar", "transporteescolar", "tioescolar", "tiadavan", "motoristadevan"],
+  "story": {"selo": "Pergunta do dia", "emoji": "🧪", "titulo": "Você sabe quando vence o seu *exame toxicológico*?", "pergunta": "Conta pra gente 👇"},
+  "status": "pendente", "publicado_em": null
+ },
+ {
+  "id": "054", "data_sugerida": "2026-12-24", "dia": "qui", "formato": "carrossel", "pilar": "app",
+  "tema": "Avisar + local: o pai sabe que você está chegando",
+  "slides": [
+   {"modelo": "capa", "selo": "Para tios e tias", "emoji": "📍", "titulo": "Chegou no portão e a criança *já está lá*", "texto": "O aviso de “estou chegando” em 1 toque, com a van no mapa.", "tamanho": 92},
+   {"modelo": "lista", "fundo": "claro", "icone": "✕", "titulo": "Como é *hoje*", "itens": ["Buzina e espera no portão", "Digita mensagem no trânsito", "Pai liga: “já está vindo?”", "A rota toda atrasa"]},
+   {"modelo": "tela", "fundo": "claro", "titulo": "*Avisar* em 1 toque", "texto": "Na chamada, cada aluno tem “Avisar”. O “Avisar + local” manda também o link da van no mapa pelo WhatsApp.", "tela": "card_bruno", "altura": 345, "topo": 0},
+   {"modelo": "lista", "fundo": "grad", "titulo": "Com o *Turminha*", "itens": ["Mensagem pronta e educada", "Link da van no mapa", "O pai desce na hora certa", "Menos tempo parado"]},
+   {"modelo": "cta", "titulo": "Teste *30 dias* grátis", "texto": "Sem cartão. Direto no navegador do celular.", "botao": "Link na bio 👆"}
+  ],
+  "legenda": "Tio e tia: quanto tempo você perde por dia esperando no portão? 📍🚐\n\nBuzina, espera, digita mensagem parado no trânsito, e o pai ainda liga perguntando se a van já está vindo.\n\nNo Turminha a Bordo, cada aluno da chamada tem dois botões:\n💬 Avisar: manda no WhatsApp do responsável uma mensagem pronta de “está chegando”\n📍 Avisar + local: manda a mesma mensagem com o link da van no mapa (com a localização ao vivo ligada e o app aberto)\n\nO pai desce na hora certa e a rota anda.\n\nTeste 30 dias grátis, sem cartão — link na bio.\n\nComo você avisa os pais hoje que está chegando? Conta aqui 👇",
+  "hashtags": ["vanescolar", "transporteescolar", "tioescolar", "tiadavan", "motoristadevan"],
+  "story": {"selo": "Pergunta do dia", "emoji": "📍", "titulo": "Como você avisa os pais que *está chegando*?", "pergunta": "Conta pra gente 👇"},
+  "status": "pendente", "publicado_em": null
+ },
+ {
+  "id": "055", "data_sugerida": "2026-12-25", "dia": "sex", "formato": "carrossel", "pilar": "pais",
+  "tema": "Manual da van: as regras de 2027 numa página só",
+  "slides": [
+   {"modelo": "capa", "selo": "🤝 Você e os pais", "emoji": "📄", "titulo": "O *manual da van* para 2027", "texto": "Uma página com os combinados, entregue antes da 1ª rota.", "tamanho": 96},
+   {"modelo": "texto", "fundo": "claro", "emoji": "💡", "titulo": "Por que *uma página*", "texto": "Família nova não conhece o seu jeito de trabalhar. Com tudo escrito desde o começo, você não precisa repetir a mesma explicação o ano inteiro."},
+   {"modelo": "lista", "fundo": "claro", "icone": "1", "titulo": "O que *colocar*", "itens": ["Horários de ida e volta", "Tempo de espera no portão", "Até quando avisar a falta", "Vencimento e forma de pagamento", "Quem pode buscar"]},
+   {"modelo": "texto", "fundo": "claro", "emoji": "💬", "titulo": "Como *entregar*", "caixa": "Olá! Seja bem-vinda à van 🚐 Mandei o nosso manual com os combinados do ano. Qualquer dúvida, é só me chamar. Vamos juntos em 2027! 💛"},
+   {"modelo": "texto", "fundo": "grad", "emoji": "✨", "titulo": "Combinado claro *é respeito*", "texto": "Respeito ao seu trabalho e às outras famílias da rota. Regra igual para todos evita conversa difícil depois."},
+   {"modelo": "cta", "botao": "Salvar e compartilhar 💛", "titulo": "Salve e *monte o seu*", "texto": "E mande para o colega que vai receber família nova."}
+  ],
+  "legenda": "Feliz Natal, tio e tia! 🎄 Quando sobrar um tempinho nas férias, vale preparar isto: o manual da van para 2027. 📄🚐\n\nUma página só, entregue antes da primeira rota, com os combinados:\n1️⃣ Horários de ida e volta\n2️⃣ Tempo de espera no portão\n3️⃣ Até quando o pai avisa a falta\n4️⃣ Vencimento e forma de pagamento\n5️⃣ Quem pode buscar a criança\n\nFamília nova não conhece o seu jeito de trabalhar. Com tudo escrito desde o começo, você não precisa repetir a mesma explicação o ano inteiro. Tem uma mensagem pronta no carrossel para mandar junto.\n\nSalve e conta: que regra não pode faltar no seu manual? 👇",
+  "hashtags": ["vanescolar", "transporteescolar", "tioescolar", "tiadavan", "motoristadevan"],
+  "story": {"selo": "Pergunta do dia", "emoji": "📄", "titulo": "Que regra *não pode faltar* no manual da sua van?", "pergunta": "Conta pra gente 👇"},
+  "status": "pendente", "publicado_em": null
+ },
+ {
+  "id": "056", "data_sugerida": "2026-12-26", "dia": "sáb", "formato": "carrossel", "pilar": "pratico",
+  "tema": "Pneus da van: calibragem, desgaste e o limite de 1,6 mm",
+  "slides": [
+   {"modelo": "capa", "selo": "🧰 Van caprichada", "emoji": "🛞", "titulo": "Os pneus da van *aguentam 2027*?", "texto": "5 minutos de conferência valem um ano de rota tranquila.", "tamanho": 96},
+   {"modelo": "lista", "fundo": "claro", "titulo": "Calibragem *certa*", "itens": ["Toda semana, com pneu frio", "Na pressão do manual da van", "Com a van carregada, siga a carga", "Não esqueça o estepe"]},
+   {"modelo": "numero", "fundo": "claro", "selo": "Limite legal", "numero": "1,6", "titulo": "mm de *sulco*", "texto": "Abaixo disso o pneu está careca. O “TWI”, uma marquinha dentro do sulco, mostra o limite: chegou nela, é hora de trocar."},
+   {"modelo": "lista", "fundo": "claro", "icone": "✕", "titulo": "Sinais de *alerta*", "itens": ["Bolha na lateral", "Corte ou rachadura", "Desgaste só de um lado", "Van puxando para um lado"]},
+   {"modelo": "texto", "fundo": "grad", "emoji": "🔄", "titulo": "Férias: *hora do rodízio*", "texto": "Rodízio, alinhamento e balanceamento no intervalo do manual. Com a van parada, você faz sem perder rota."},
+   {"modelo": "cta", "botao": "Salvar e compartilhar 💛", "titulo": "Salve e *confira hoje*", "texto": "E mande para o colega que só lembra do pneu quando fura."}
+  ],
+  "legenda": "Tio e tia: quando foi a última vez que você olhou de perto os pneus da van? 🛞🚐\n\n✅ Calibre toda semana, com o pneu frio, na pressão indicada no manual (com a van cheia, use a pressão para carga). E não esqueça o estepe.\n📏 O limite legal do sulco é 1,6 mm. A marquinha TWI dentro do sulco mostra esse limite: chegou nela, é troca.\n⚠️ Fique de olho em bolhas, cortes, desgaste de um lado só e van puxando para um lado.\n🔄 Aproveite as férias para rodízio, alinhamento e balanceamento, no intervalo que o manual indica.\n\nPneu bom é freada curta e viagem tranquila para a turma toda.\n\nSalve e conta: de quanto em quanto tempo você calibra? 👇",
+  "hashtags": ["vanescolar", "transporteescolar", "tioescolar", "tiadavan", "motoristadevan"],
+  "story": {"selo": "Pergunta do dia", "emoji": "🛞", "titulo": "De quanto em quanto tempo você *calibra os pneus*?", "pergunta": "Conta pra gente 👇"},
+  "status": "pendente", "publicado_em": null
+ },
+ {
+  "id": "057", "data_sugerida": "2026-12-27", "dia": "dom", "formato": "post", "pilar": "afeto",
+  "tema": "Frase de domingo: as crianças que vão chegar em 2027",
+  "slides": [
+   {"modelo": "citacao", "fundo": "grad", "selo": "💛 Domingo", "texto": "Tem criança que ainda nem sabe, mas em 2027 vai ganhar um *tio ou uma tia da van* para lembrar a vida inteira.", "autor": "Boas festas, tios e tias"}
+  ],
+  "legenda": "Em fevereiro, tem criança entrando na van pela primeira vez. Com um pouco de medo, a mochila maior que ela e o pai acenando no portão. 🚐💛\n\nE do outro lado vai ter você: o bom-dia, o cinto conferido, a música repetida, a chegada bem-feita. Muita gente lembra do tio ou da tia da van até adulto.\n\nBoas festas e um ótimo 2027, tio e tia!\n\nComenta aqui com um 💛 se você já está com saudade da turma 👇",
+  "hashtags": ["vanescolar", "transporteescolar", "tioescolar", "tiadavan", "motoristadevan"],
+  "story": {"selo": "Pergunta do dia", "emoji": "💛", "titulo": "O que você mais quer *viver na van* em 2027?", "pergunta": "Conta pra gente 👇"},
+  "status": "pendente", "publicado_em": null
  }
 ]
